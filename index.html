@@ -80,6 +80,16 @@ details p{margin:.8rem 0 0;color:var(--muted)}
 .cv b{font-family:var(--serif);font-weight:500;font-size:1.15rem}
 .cv span{color:var(--muted);display:block;font-size:.95rem}
 
+.hero-side{display:flex;flex-direction:column}
+.portrait{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 18%;border-radius:1.5rem 1.5rem 0 0}
+.hero-side .panel{border-radius:0 0 1.5rem 1.5rem}
+.map{display:block;width:100%;height:22rem;border:0;border-radius:1rem;margin-top:3rem;background:var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:44rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:1rem;background:var(--line)}
+.gallery .plan img{object-fit:contain;background:var(--white);border:1px solid var(--line)}
+.gallery figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
+
 footer{background:var(--deep-2);color:#dbe7e5;padding:2.5rem 0;font-size:.92rem}
 footer a{color:var(--sun)}
 footer p{margin:.2rem 0;max-width:none}
@@ -89,6 +99,10 @@ footer p{margin:.2rem 0;max-width:none}
   .hero .wrap,.split{grid-template-columns:1fr;gap:2.5rem}
   .who{grid-template-columns:1fr}
   .topics{columns:1}
+  .map{height:18rem}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery .plan{grid-column:1/-1}
+  .gallery .plan img{aspect-ratio:4/3}
   section{padding:3.25rem 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -121,6 +135,8 @@ footer p{margin:.2rem 0;max-width:none}
         <a class="btn ghost" href="#cabinet">Voir le cabinet</a>
       </div>
     </div>
+    <div class="hero-side">
+      <img class="portrait" src="portrait.jpg" width="560" height="560" alt="Portrait d’Adrien de Framond, psychologue clinicien">
     <aside class="panel" aria-label="Infos pratiques">
       <h2>En pratique</h2>
       <dl>
@@ -134,6 +150,7 @@ footer p{margin:.2rem 0;max-width:none}
         <dd><a href="mailto:adriendeframondpsychologue@gmail.com">adriendeframondpsychologue@gmail.com</a></dd>
       </dl>
     </aside>
+    </div>
   </div>
 </section>
 
@@ -182,7 +199,7 @@ footer p{margin:.2rem 0;max-width:none}
     <div>
       <h2>Le cabinet</h2>
       <p><strong>Chemin de Charrière Blanche<br>69130 Écully</strong></p>
-      <p>Le cabinet est au 4e étage, avec ascenseur. Le parking est gratuit.</p>
+      <p>Le cabinet se trouve dans le bâtiment « Le Charme », au sein du Domaine de Charrière Blanche, au 4e étage avec ascenseur. Le parking est gratuit.</p>
       <p>Pour trouver le bâtiment, cherchez « Adrien de Framond » sur Google Maps.</p>
       <div class="actions">
         <a class="btn ghost" href="https://www.google.com/maps/place/Adrien+de+Framond/@45.7797122,4.7709053,17z/data=!3m1!4b1!4m6!3m5!1s0x47f4eba6b92ad5dd:0x31a72855aa5c0088!8m2!3d45.7797085!4d4.7734802!16s%2Fg%2F11s7ptg8s0">Ouvrir dans Google Maps</a>
@@ -196,6 +213,14 @@ footer p{margin:.2rem 0;max-width:none}
       </table>
       <p class="note">Les téléconsultations sont possibles pour les adolescents et les adultes, après une première rencontre au cabinet.</p>
     </div>
+  </div>
+  <div class="wrap">
+    <iframe class="map" title="Carte : emplacement du cabinet d’Adrien de Framond à Écully" src="https://www.google.com/maps?q=45.7797085,4.7734802&amp;z=17&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <ul class="gallery">
+      <li><figure><img src="cabinet-1.jpg" width="900" height="1200" loading="lazy" alt="Salle de consultation : deux fauteuils gris autour d’un tapis, près d’une grande fenêtre et d’une plante"><figcaption>La salle de consultation</figcaption></figure></li>
+      <li><figure><img src="cabinet-2.jpg" width="900" height="1200" loading="lazy" alt="Salle de consultation vue depuis le bureau, avec fauteuils, fenêtre sur les arbres et placard en bois clair"><figcaption>Vue depuis le bureau</figcaption></figure></li>
+      <li class="plan"><figure><img src="plan-domaine.jpg" width="758" height="700" loading="lazy" alt="Plan du Domaine de Charrière Blanche avec le bâtiment Le Charme entouré en rouge"><figcaption>Plan du domaine : le cabinet est dans le bâtiment Le Charme</figcaption></figure></li>
+    </ul>
   </div>
 </section>
 
