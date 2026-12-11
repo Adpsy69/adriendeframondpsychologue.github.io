@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrien de Framond – Psychologue clinicien à Écully</title>
+<meta name="description" content="Psychologue clinicien et psychothérapeute à Écully. Enfants, adolescents et adultes : anxiété, stress, deuil, bilans psychologiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2b36; --muted:#52646f; --paper:#f4f7f6; --white:#fff;
+  --deep:#1f4a4f; --deep-2:#173a3e; --sun:#e9c46a; --line:#d5dfdc;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;font:400 1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:1.25rem}
+h3{font-size:1.3rem;margin-bottom:.4rem}
+p{margin:0 0 1rem;max-width:62ch}
+section{padding:4.5rem 0;border-top:1px solid var(--line)}
+
+header{position:sticky;top:0;z-index:10;background:rgba(244,247,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none}
+nav{display:flex;gap:1.5rem;align-items:center}
+nav a{text-decoration:none;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--deep);color:var(--white);text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--deep-2)}
+.btn.ghost{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 2px var(--deep)}
+.btn.ghost:hover{background:var(--deep);color:var(--white)}
+nav .btn{padding:.55rem 1.1rem;color:var(--white)}
+
+.hero{border:0;padding:4.5rem 0 5rem}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4rem);margin-bottom:1.25rem}
+.hero p.lead{font-size:1.2rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.75rem}
+.panel{background:var(--deep);color:var(--white);border-radius:1.5rem;padding:2rem}
+.panel h2{font-size:1.4rem;margin-bottom:1rem;color:var(--sun)}
+.panel dl{margin:0}
+.panel dt{font-weight:600;margin-top:1rem}
+.panel dd{margin:0;opacity:.9}
+.panel a{color:var(--sun)}
+
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem;margin-top:2rem}
+.who div{padding:1.25rem 0;border-top:1px solid var(--line)}
+.who div:last-child:nth-child(odd){grid-column:1/-1}
+.who p{margin:0;color:var(--muted)}
+.topics{columns:2;column-gap:3rem;padding:0;margin:1.5rem 0 0;list-style:none}
+.topics li{padding:.45rem 0 .45rem 1.4rem;position:relative;break-inside:avoid}
+.topics li::before{content:"";position:absolute;left:0;top:1.05rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--sun)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}
+table{border-collapse:collapse;width:100%;margin:0 0 1rem}
+th,td{text-align:left;padding:.7rem 0;border-bottom:1px solid var(--line)}
+th{font-weight:600;width:40%}
+.price{font-family:var(--serif);font-size:3rem;line-height:1}
+.price small{font-family:var(--sans);font-size:1rem;color:var(--muted)}
+.note{color:var(--muted);font-size:.95rem}
+.alt{background:var(--white)}
+
+details{border-top:1px solid var(--line);padding:1.1rem 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--deep)}
+details[open] summary::after{content:"–"}
+details p{margin:.8rem 0 0;color:var(--muted)}
+.cv{list-style:none;padding:0;margin:0}
+.cv li{padding:.8rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5rem 1fr;gap:1rem}
+.cv b{font-family:var(--serif);font-weight:500;font-size:1.15rem}
+.cv span{color:var(--muted);display:block;font-size:.95rem}
+
+.hero-side{display:flex;flex-direction:column}
+.portrait{display:block;width:3rem;height:3rem;object-fit:cover;border-radius:50%;margin-bottom:1rem}
+
+.map{display:block;width:100%;height:22rem;border:0;border-radius:1rem;margin-top:3rem;background:var(--line)}
+.gallery{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.gallery li{flex:none}
+.gallery figure{margin:0}
+.gallery img{display:block;height:11rem;width:auto;border-radius:.75rem;background:var(--line)}
+
+.gallery figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem;width:0;min-width:100%}
+
+footer{background:var(--deep-2);color:#dbe7e5;padding:2.5rem 0;font-size:.92rem}
+footer a{color:var(--sun)}
+footer p{margin:.2rem 0;max-width:none}
+
+@media (max-width:52rem){
+  nav a:not(.btn){display:none}
+  .hero .wrap,.split{grid-template-columns:1fr;gap:2.5rem}
+  .who{grid-template-columns:1fr}
+  .topics{columns:1}
+  .map{height:18rem}
+  .gallery img{height:7rem}
+  section{padding:3.25rem 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Adrien de Framond</a>
+    <nav aria-label="Navigation principale">
+      <a href="#accompagnement">Accompagnement</a>
+      <a href="#cabinet">Cabinet</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#faq">Questions</a>
+      <a class="btn" href="https://www.doctolib.fr/psychologue/lyon/adrien-de-framond">Prendre rendez-vous</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Un espace pour mettre des mots sur ce qui pèse.</h1>
+      <p class="lead">Psychologue clinicien et psychothérapeute à Écully. Je reçois les enfants, les adolescents et les adultes, pour un suivi ou un accompagnement psychologique.</p>
+      <div class="actions">
+        <a class="btn" href="https://www.doctolib.fr/psychologue/lyon/adrien-de-framond">Prendre rendez-vous sur Doctolib</a>
+        <a class="btn ghost" href="#cabinet">Voir le cabinet</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <img class="portrait" src="portrait.jpg" width="560" height="560" alt="Portrait d’Adrien de Framond, psychologue clinicien">
+    <aside class="panel" aria-label="Infos pratiques">
+      <h2>En pratique</h2>
+      <dl>
+        <dt>Au cabinet</dt>
+        <dd>Mercredi et jeudi, 8h–20h</dd>
+        <dt>Adresse</dt>
+        <dd>Chemin de Charrière Blanche<br>69130 Écully · 4e étage avec ascenseur<br><a href="https://www.google.com/maps/place/Adrien+de+Framond/@45.7797122,4.7709053,17z/data=!3m1!4b1!4m6!3m5!1s0x47f4eba6b92ad5dd:0x31a72855aa5c0088!8m2!3d45.7797085!4d4.7734802!16s%2Fg%2F11s7ptg8s0">Voir sur Google Maps</a></dd>
+        <dt>Séance</dt>
+        <dd>60 €, règlement par chèque ou espèces</dd>
+        <dt>Contact</dt>
+        <dd><a href="mailto:adriendeframondpsychologue@gmail.com">adriendeframondpsychologue@gmail.com</a></dd>
+      </dl>
+    </aside>
+    </div>
+  </div>
+</section>
+
+<section id="accompagnement">
+  <div class="wrap">
+    <h2>Qui je reçois</h2>
+    <p>Diplômé en psychologie clinique et en psychopathologie de l’enfant et de l’adolescent, j’ai aussi travaillé avec des adultes de tous âges. Je reçois au cabinet :</p>
+    <div class="who">
+      <div><h3>Les enfants</h3><p>Pour des difficultés émotionnelles, relationnelles ou scolaires.</p></div>
+      <div><h3>Les adolescents</h3><p>Pour trouver des repères et mieux comprendre ce qu’ils traversent.</p></div>
+      <div><h3>Les adultes</h3><p>À tout âge, pour un mal-être, une période difficile ou des questions sur soi.</p></div>
+    </div>
+
+    <h3 style="margin-top:3rem">Les raisons de consulter</h3>
+    <p>Elles sont multiples, et vous n’avez pas besoin d’avoir une demande précise pour venir. Je suis à l’écoute de :</p>
+    <ul class="topics">
+      <li>La régulation des émotions</li>
+      <li>La gestion du stress</li>
+      <li>Les périodes d’anxiété ou d’angoisse</li>
+      <li>Les deuils difficiles et les traumatismes</li>
+      <li>Le mal-être et les sensations de déprime</li>
+      <li>Les questions sur ses besoins, ses valeurs, soi</li>
+      <li>Les inquiétudes pour ses enfants : scolarité, état émotionnel</li>
+      <li>Les difficultés relationnelles, personnelles ou professionnelles</li>
+    </ul>
+    <p style="margin-top:1.5rem">Les rencontres s’inscrivent plus ou moins dans la durée, selon les demandes et les besoins de chacun.</p>
+  </div>
+</section>
+
+<section class="alt" id="bilans">
+  <div class="wrap split">
+    <div>
+      <h2>Bilans psychologiques</h2>
+      <p>Au cabinet, je réalise des bilans psychologiques pour mieux comprendre sa façon de fonctionner : test psychométrique (dont le QI), test affectif et test de personnalité.</p>
+      <p class="note">Le tarif se fait sur devis, de 60 € à 400 € selon le bilan.</p>
+    </div>
+    <div>
+      <h2>Ma pratique</h2>
+      <p>Je mets à disposition mon écoute, mon savoir-faire et mon expérience pour aider face aux difficultés et aux souffrances de chacun. Je m’engage à respecter le code de déontologie des psychologues.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cabinet">
+  <div class="wrap split">
+    <div>
+      <h2>Le cabinet</h2>
+      <p><strong>Chemin de Charrière Blanche<br>69130 Écully</strong></p>
+      <p>Le cabinet se trouve dans le bâtiment « Le Charme », au sein du Domaine de Charrière Blanche, au 4e étage avec ascenseur. Le parking est gratuit.</p>
+      <p>Pour trouver le bâtiment, cherchez « Adrien de Framond » sur Google Maps.</p>
+      <div class="actions">
+        <a class="btn ghost" href="https://www.google.com/maps/place/Adrien+de+Framond/@45.7797122,4.7709053,17z/data=!3m1!4b1!4m6!3m5!1s0x47f4eba6b92ad5dd:0x31a72855aa5c0088!8m2!3d45.7797085!4d4.7734802!16s%2Fg%2F11s7ptg8s0">Ouvrir dans Google Maps</a>
+      </div>
+    </div>
+    <div>
+      <h2>Horaires</h2>
+      <table>
+        <tr><th scope="row">Mercredi</th><td>8h – 20h</td></tr>
+        <tr><th scope="row">Jeudi</th><td>8h – 20h</td></tr>
+      </table>
+      <p class="note">Les téléconsultations sont possibles pour les adolescents et les adultes, après une première rencontre au cabinet.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <iframe class="map" title="Carte : emplacement du cabinet d’Adrien de Framond à Écully" src="https://www.google.com/maps?q=45.7797085,4.7734802&amp;z=17&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <ul class="gallery">
+      <li><figure><img src="cabinet-1.jpg" width="900" height="1200" loading="lazy" alt="Salle de consultation : deux fauteuils gris autour d’un tapis, près d’une grande fenêtre et d’une plante"><figcaption>La salle de consultation</figcaption></figure></li>
+      <li><figure><img src="cabinet-2.jpg" width="900" height="1200" loading="lazy" alt="Salle de consultation vue depuis le bureau, avec fauteuils, fenêtre sur les arbres et placard en bois clair"><figcaption>Vue depuis le bureau</figcaption></figure></li>
+      <li><figure><img src="plan-domaine.jpg" width="758" height="700" loading="lazy" alt="Plan du Domaine de Charrière Blanche avec le bâtiment Le Charme entouré en rouge"><figcaption>Plan du domaine : le cabinet est dans le bâtiment Le Charme</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="tarifs">
+  <div class="wrap split">
+    <div>
+      <h2>Tarifs</h2>
+      <div class="price">60 € <small>l’entretien psychologique</small></div>
+      <p style="margin-top:1rem">Règlement par chèque ou espèces. Les cartes bancaires ne sont pas acceptées.</p>
+    </div>
+    <div>
+      <p>Les consultations ne sont pas remboursées par l’Assurance Maladie, et la carte Vitale n’est pas acceptée. Certaines mutuelles prennent en charge une partie des séances : renseignez-vous auprès de la vôtre.</p>
+      <p><strong>Annulation :</strong> toute séance non honorée et non décommandée 48 heures à l’avance est due (60 €).</p>
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap split">
+    <div>
+      <h2>Parcours</h2>
+      <p>Psychologue clinicien et psychothérapeute. Mon master m’a permis d’obtenir ces deux titres. Je me forme actuellement à l’EMDR.</p>
+    </div>
+    <ul class="cv">
+      <li><b>2024</b><div>EMDR (en cours)<span>IFEMDR</span></div></li>
+      <li><b>2022</b><div>Le dessin dans l’examen psychologique de l’enfant<span>APPEA</span></div></li>
+      <li><b>2019</b><div>Master en psychologie clinique et psychopathologie de l’enfant et de l’adolescent<span>Université Catholique de Lyon (UCLY)</span></div></li>
+      <li><b>2019</b><div>Stages en psychiatrie générale et en centre médico-psychologique<span>Clinique Saint-Vincent-de-Paul (Bron) · ITTAC (Villeurbanne)</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2>Questions fréquentes</h2>
+    <details><summary>Les séances sont-elles remboursées ?</summary><p>Non, pas par l’Assurance Maladie, et la carte Vitale n’est pas acceptée. Certaines mutuelles remboursent une partie des séances.</p></details>
+    <details><summary>Peut-on consulter en visio ?</summary><p>Oui, pour les adolescents et les adultes, après une première rencontre au cabinet.</p></details>
+    <details><summary>Comment payer ?</summary><p>Par chèque ou en espèces. Les cartes bancaires ne sont pas acceptées.</p></details>
+    <details><summary>Que se passe-t-il si j’annule ?</summary><p>Une séance non décommandée au moins 48 heures à l’avance est due.</p></details>
+    <details><summary>Réalisez-vous des bilans psychologiques ?</summary><p>Oui : tests psychométriques (dont le QI), affectifs et de personnalité, sur devis.</p></details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Prendre rendez-vous</h2>
+    <p>La prise de rendez-vous se fait sur Doctolib. Vous pouvez aussi m’écrire.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.doctolib.fr/psychologue/lyon/adrien-de-framond">Prendre rendez-vous sur Doctolib</a>
+      <a class="btn ghost" href="mailto:adriendeframondpsychologue@gmail.com">Écrire un e-mail</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Adrien de Framond</strong> · Psychologue clinicien · RPPS n° 10008776071</p>
+    <p>Chemin de Charrière Blanche, 69130 Écully · <a href="mailto:adriendeframondpsychologue@gmail.com">adriendeframondpsychologue@gmail.com</a></p>
+    <p>© 2026 Adrien de Framond</p>
+  </div>
+</footer>
+</body>
+</html>
